@@ -1,0 +1,353 @@
+.mybtn{
+padding-bottom:30px !important;
+border:1px solid grey !important;
+color:white !important;
+}
+
+.myText{
+width:760px !important;
+}
+
+.myLink{
+text-decoration:none !important;
+}
+
+.field_title{
+color:#337ab7 !important;
+font-size:14px !important;
+}
+
+.top_pad{
+padding-top: 20px;
+}
+
+.left_pad{
+padding-top: 12px;
+padding-left: 14px;
+}
+
+.all_pad{
+  padding: 15px;
+  min-width: 94% !important;
+}
+
+.title-head{
+color:#0073aa !important;
+font-size:22px !important;
+}
+
+.myAlert{
+font-size:12px !important;
+padding:5px !important;
+}
+
+/* toggle css */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 55px;
+  height: 25px;
+}
+
+.switch input {display:none;}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 30px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+#lp_eu_cookies_form label.error {
+    color: red;
+    margin-top: 5px;
+}
+
+.lp_eu_custom_css{
+	margin-top: 15px;
+}
+
+#lp_eu_theme_css {
+    position: relative;
+    top: -5px;
+}
+
+.logo-hh {
+      margin-bottom: 21px;
+}
+
+/* age verification CSS start*/
+
+/* The Modal (background) */
+#lp-overlay-wrap {
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  background: #E6E6E6;
+  z-index: 10000;
+  display: block;
+  top: 0;
+  left: 0;
+}
+
+#lp-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: white;
+  z-index: 10001;
+  padding: 30px 40px 34px;
+  -webkit-box-shadow: 0 2px 6px rgba(100, 100, 100, 0.3);
+  -moz-box-shadow: 0 2px 6px rgba(100, 100, 100, 0.3);
+  box-shadow: 0 2px 6px rgba(100, 100, 100, 0.3);
+}
+#lp-overlay h1 {
+  margin-bottom: 20px;
+}
+#lp-overlay p {
+  margin-bottom: 10px;
+}
+#lp-overlay .submit {
+  margin-bottom: 0;
+}
+
+#lp-overlay input[type=text] {
+  width: 50px;
+  outline: none;
+}
+#lp-overlay #lp_verify_y {
+  width: 70px;
+}
+
+#lp-overlay .error {
+  padding: 12px;
+  background-color: #ffebe8;
+  border: 1px solid #c00;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  border-radius: 3px;
+}
+
+input#lp_verify_remember
+{
+  margin: auto;
+
+}
+
+input#lp_verify
+{
+  margin-left: 5%;
+}
+
+form#lp_age_verify_form table.form-table label
+{
+width: -webkit-fill-available;
+}
+
+form#lp_age_verify_form table.form-table label span.description
+{
+  font-weight: 100;
+  margin-left: 3%;
+}
+
+
+
+/* Minimum width of 400 pixels. */
+@media screen and (min-width: 400px) {
+
+  #lp-overlay {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 40%;
+    height: auto;
+    margin: 100px auto 0 auto;
+  }
+
+}
+@media screen and (max-width: 768px) {
+
+  #lp-overlay {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 90%;
+    height: auto;
+    margin: 100px auto 0 auto;
+  }
+}
+/* Age verification CSS End*/
+
+.copied {
+  background: #1266ae;
+  color: #fff;
+  font-weight: bold;
+  top: 0;
+  text-align: center;
+  padding: 15px;
+  display: none;
+  font-size: 18px;
+  margin: 10px;
+}
+.copied1 {
+  background: #1266ae;
+  color: #fff;
+  font-weight: bold;
+  top: 0;
+  text-align: center;
+  padding: 15px;
+  display: none;
+  font-size: 18px;
+  margin: 10px;
+}
+.legal-button {
+  border: none;
+  color: white;
+  padding: 5px 5px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  -webkit-transition-duration: 0.4s; /* Safari */
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+.btn-blk {
+  background-color: white;
+  color: black;
+  border: 1px solid #8d96a0;
+  margin-top: 10px;
+}
+
+.btn-blk:hover {
+  background-color: #8d96a0;
+  color: white;
+  border: 1px solid black;
+}
+
+#legel_eagel_general_shortcode_input {
+    width: 100%;
+    margin-top: 10px;
+}
+.le-general-shortcode-area, .le-shortcode-area{
+  display: none;
+}
+
+#legel_eagel_shortcode_input {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.Legal_Eagel_General_select_box{
+  width: 100%;
+}
+.Legal_Eagel_select_box {
+  width: 100%;
+}
+#popup_select_field{
+  width: 100%;
+}
+/*Collapsible*/
+
+.collapsible {
+  background-color: #F3F4F5;
+  color: #23282D;
+  cursor: pointer;
+  padding: 18px;
+  width: 84%;
+  border: 1px solid #e2e4e7;
+  text-align: left;
+  outline: none;
+}
+
+.active, .collapsible:hover {
+  background-color: #fff;
+}
+
+.content {
+  padding: 0 18px;
+  display: none;
+  overflow: hidden;
+  background-color: #f1f1f1;
+}
+
+.collapsible-arrow{
+  float: right;
+}
+
+.arrow-close{
+  display: none;
+}
+
+.adlt{
+  margin-bottom: 40px !important;
+}
+.cooki{
+  margin-top:40px !important;
+}
+.dashicons.spin {
+  animation: dashicons-spin 1s infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes dashicons-spin {
+  0% {
+    transform: rotate( 0deg );
+  }
+  100% {
+    transform: rotate( 360deg );
+  }
+}
+span#cookie_loader{
+  width: 55px;
+  height: 25px;
+}
+span#adult_loader{
+  width: 55px;
+  height: 25px;
+}
+.adult-info{
+  margin: 0px !important;;
+}

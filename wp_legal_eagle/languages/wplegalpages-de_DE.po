@@ -1,0 +1,447 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: wplegalpages\n"
+"POT-Creation-Date: 2016-11-23 16:17+0530\n"
+"PO-Revision-Date: 2016-11-23 17:07+0530\n"
+"Last-Translator: \n"
+"Language-Team: wpeka <chaitali.shah@hbwsl.com>\n"
+"Language: german\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.5.4\n"
+"X-Poedit-KeywordsList: _;gettext;gettext_noop;_e\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: wplegalpages\n"
+
+#: wplegalpages/createPage.php:20
+#: wplegalpages/createTemplates.php:14
+#: wplegalpages/createPopups.php:17
+msgid "WP Legal Eagle"
+msgstr "Lesezeichen bei Mr Rechtsseiten"
+
+#: wplegalpages/createPage.php:44
+msgid "Page Successfully Created. You can view your page as a normal Page in Pages Menu."
+msgstr "Seite erfolgreich erstellt. Sie können Ihre Seite als normales Menü im Seitenmenü anzeigen."
+
+#: wplegalpages/createPage.php:45
+#: wplegalpages/createTemplates.php:321
+#: wplegalpages/createTemplates.php:422
+#: wplegalpages/createTemplates.php:447
+#: wplegalpages/createPopups.php:149
+#: wplegalpages/showpages.php:82
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: wplegalpages/createPage.php:45
+#: wplegalpages/showpages.php:82
+msgid "View"
+msgstr "Aussicht"
+
+#: wplegalpages/createPage.php:131
+msgid "Create Page"
+msgstr "Seite erstellen"
+
+#: wplegalpages/createPage.php:239
+msgid "Publish"
+msgstr "Veröffentlichen"
+
+#: wplegalpages/createPage.php:245
+#: wplegalpages/legalPages.php:792
+msgid "Choose Template"
+msgstr "Vorlage auswählen"
+
+#: wplegalpages/createPage.php:267
+msgid "You are exceeding the limit of creating 20 legal pages."
+msgstr "Sie überschreiten die Grenze von 20 Rechtsseiten."
+
+#: wplegalpages/createTemplates.php:45
+msgid "Template Successfully Cloned."
+msgstr "Vorlage erfolgreich geklont."
+
+#: wplegalpages/createTemplates.php:87
+msgid "Selected Templates Cloned Successfully."
+msgstr "Ausgewählte Vorlagen wurden erfolgreich geklont."
+
+#: wplegalpages/createTemplates.php:110
+msgid "Template Deleted Successfully."
+msgstr "Vorlage erfolgreich gelöscht."
+
+#: wplegalpages/createTemplates.php:133
+msgid "Selected Templates Deleted Successfully."
+msgstr "Ausgewählte Vorlagen wurden erfolgreich gelöscht."
+
+#: wplegalpages/createTemplates.php:151
+msgid "Template Successfully Updated."
+msgstr "Vorlage erfolgreich aktualisiert."
+
+#: wplegalpages/createTemplates.php:166
+msgid "Template Successfully Created."
+msgstr "Vorlage erfolgreich erstellt."
+
+#: wplegalpages/createTemplates.php:269
+msgid "Available Templates"
+msgstr "Verfügbare Vorlagen"
+
+#: wplegalpages/createTemplates.php:274
+#: wplegalpages/createTemplates.php:348
+msgid "Bulk Action"
+msgstr "Schüttgut"
+
+#: wplegalpages/createTemplates.php:275
+#: wplegalpages/createTemplates.php:321
+#: wplegalpages/createTemplates.php:349
+#: wplegalpages/createPopups.php:149
+msgid "Delete"
+msgstr "Löschen"
+
+#: wplegalpages/createTemplates.php:276
+#: wplegalpages/createTemplates.php:321
+#: wplegalpages/createTemplates.php:350
+msgid "Clone"
+msgstr "Klon"
+
+#: wplegalpages/createTemplates.php:278
+#: wplegalpages/createTemplates.php:352
+msgid "Apply"
+msgstr "Übernehmen"
+
+#: wplegalpages/createTemplates.php:285
+#: wplegalpages/createTemplates.php:337
+#: wplegalpages/createPopups.php:124
+#: wplegalpages/createPopups.php:163
+#: wplegalpages/showpages.php:40
+#: wplegalpages/showpages.php:100
+msgid "S.No."
+msgstr "Ordnungsnummer"
+
+#: wplegalpages/createTemplates.php:286
+#: wplegalpages/createTemplates.php:338
+#: wplegalpages/createPopups.php:125
+#: wplegalpages/createPopups.php:164
+msgid "Template Title"
+msgstr "Vorlagenbezeichnung"
+
+#: wplegalpages/createTemplates.php:287
+#: wplegalpages/createTemplates.php:339
+#: wplegalpages/createPopups.php:126
+#: wplegalpages/createPopups.php:165
+msgid "Shortcode"
+msgstr "Kurzcode"
+
+#: wplegalpages/createTemplates.php:288
+#: wplegalpages/createTemplates.php:340
+#: wplegalpages/createTemplates.php:427
+msgid "Notes"
+msgstr "Notizen"
+
+#: wplegalpages/createTemplates.php:289
+#: wplegalpages/createTemplates.php:341
+#: wplegalpages/createPopups.php:127
+#: wplegalpages/createPopups.php:166
+#: wplegalpages/showpages.php:44
+#: wplegalpages/showpages.php:104
+msgid "Action"
+msgstr "Vorlagen"
+
+#: wplegalpages/createTemplates.php:329
+msgid "No posts yet"
+msgstr "Noch keine Pop-ups"
+
+#: wplegalpages/createTemplates.php:422
+msgid "Create"
+msgstr "Seite erstellen"
+
+#: wplegalpages/createTemplates.php:422
+msgid "Template"
+msgstr "Vorlagenbezeichnung"
+
+#: wplegalpages/createTemplates.php:447
+#: wplegalpages/createPopups.php:234
+msgid "Save"
+msgstr "sparen"
+
+#: wplegalpages/createPopups.php:189
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: wplegalpages/createPopups.php:190
+msgid "Legal Pages"
+msgstr "Rechtsseiten"
+
+#: wplegalpages/createPopups.php:191
+msgid "Create Page"
+msgstr "Seite erstellen"
+
+#: wplegalpages/createPopups.php:192
+msgid "Create/Edit Templates"
+msgstr "Vorlagen erstellen / bearbeiten"
+
+#: wplegalpages/createPopups.php:193
+msgid "Create Popups"
+msgstr "Erstellen Sie Popups"
+
+#: wplegalpages/createPopups.php:194
+msgid "EU Cookies"
+msgstr "EU-Plätzchen"
+
+#: wplegalpages/legalPages.php:780
+msgid "<h5>"
+msgstr ""
+
+#: wplegalpages/updateEUCookies.php:57
+msgid "EU Cookies"
+msgstr "Europäischen Union Cookies"
+
+#: wplegalpages/updateEUCookies.php:64
+msgid "Cookie Bar"
+msgstr "Europäischen Union Cookies"
+
+#: wplegalpages/updateEUCookies.php:70
+msgid "Cookie Title"
+msgstr "Plätzchen-Titel"
+
+#: wplegalpages/updateEUCookies.php:73
+msgid "Cookie Message Body"
+msgstr "Nachricht"
+
+#: wplegalpages/updateEUCookies.php:106
+msgid "Button Text"
+msgstr "Schaltflächentext"
+
+#: wplegalpages/updateEUCookies.php:108
+msgid "I agree"
+msgstr "ich stimme zu"
+
+#: wplegalpages/updateEUCookies.php:110
+msgid "Link Text"
+msgstr "Link-Text"
+
+#: wplegalpages/updateEUCookies.php:114
+msgid "Link URL"
+msgstr "Link-URL"
+
+#: wplegalpages/updateEUCookies.php:120
+msgid "Use Theme CSS"
+msgstr "Verwenden Sie Theme CSS"
+
+#: wplegalpages/updateEUCookies.php:124
+msgid "Box Background Color"
+msgstr "Box Hintergrundfarbe"
+
+#: wplegalpages/updateEUCookies.php:128
+msgid "Box Text Color"
+msgstr "Kastentext Farbe"
+
+#: wplegalpages/updateEUCookies.php:132
+msgid "Button Background Color"
+msgstr "Schaltfläche Hintergrundfarbe"
+
+#: wplegalpages/updateEUCookies.php:136
+msgid "Button Text Color"
+msgstr "Schaltflächentextfarbe"
+
+#: wplegalpages/updateEUCookies.php:140
+msgid "Link Color"
+msgstr "Link Farbe"
+
+#: wplegalpages/updateEUCookies.php:144
+msgid "Text Size"
+msgstr "Textgröße"
+
+#: wplegalpages/updateEUCookies.php:160
+#: wplegalpages/createPopups.php:234
+msgid "Update"
+msgstr "Aktualisieren"
+
+#: wplegalpages/createPopups.php:35
+msgid "Popup Successfully Updated."
+msgstr "Popup erfolgreich aktualisiert."
+
+#: wplegalpages/createPopups.php:46
+msgid "Popup Successfully Created."
+msgstr "Popup erfolgreich erstellt."
+
+#: wplegalpages/createPopups.php:120
+msgid "Available Popups"
+msgstr "Verfügbare Pop-Ups"
+
+#: wplegalpages/createPopups.php:157
+msgid "No popups yet"
+msgstr "Noch keine Pop-ups"
+
+#: wplegalpages/createPopups.php:173
+msgid "Use Template Shortcode"
+msgstr "Verwenden Sie Template-Kurzcode"
+
+#: wplegalpages/createPopups.php:174
+msgid " Select the template from below drop down for which you need to have popup and copy paste the shortcodes to the editor."
+msgstr "Wählen Sie aus der Dropdown-Liste die Vorlage aus, für die Sie Popup und Kopieren Sie die Shortcodes in den Editor einfügen möchten."
+
+#: wplegalpages/createPopups.php:188
+msgid "Select"
+msgstr "Wählen"
+
+#: wplegalpages/createPopups.php:211
+msgid "Create Popups"
+msgstr "Erstellen Sie Pop-Ups"
+
+#: wplegalpages/createPopups.php:212
+msgid "Note:"
+msgstr "Hinweis:"
+
+#: wplegalpages/createPopups.php:212
+msgid "You can use Available Template shortcodes inside the popup to display Legal Pages on Popup. Checkbox to agree for the legal pages is added at the end of every popup forcing the user to agree the legal contents to view the page."
+msgstr "Sie können die Shortcodes \"Verfügbare Vorlagen\" im Popup verwenden, um \"Legal Pages\" auf Popup anzuzeigen. Checkbox, um die rechtlichen Seiten zu akzeptieren, wird am Ende jedes Popups hinzugefügt, die den Benutzer zwingen, die rechtlichen Inhalte zu vereinbaren, um die Seite zu sehen."
+
+#: wplegalpages/showpages.php:27
+msgid "Legal page moved to trash."
+msgstr "Die legale Seite wurde in den Papierkorb verschoben."
+
+#: wplegalpages/showpages.php:36
+msgid "Available Pages"
+msgstr "Verfügbare Seiten"
+
+#: wplegalpages/showpages.php:41
+#: wplegalpages/showpages.php:101
+msgid "Page Title"
+msgstr "Seitentitel"
+
+#: wplegalpages/showpages.php:42
+#: wplegalpages/showpages.php:102
+msgid "Author"
+msgstr "Urheber"
+
+#: wplegalpages/showpages.php:43
+#: wplegalpages/showpages.php:103
+msgid "Date"
+msgstr "Datum"
+
+#: wplegalpages/showpages.php:82
+msgid "Trash"
+msgstr "Müll"
+
+#: wplegalpages/showpages.php:92
+msgid "No page yet"
+msgstr "Noch keine Seite"
+
+#: wplegalpages/adminSetting.php:32
+msgid "Wp Legal Eagle is a simple 1 click legal page management plugin. You can quickly add in legal pages to your wordpress sites, manage templates, edit templates, create disclosure snippets, create pages all driven off custom short codes. Furthermore the business information you fill in the general settings will be automatically filled into the appropriate places within the pages due to our custom integration system we have. The icing on the cake is the hosting of unlimited popups that force the visitor to agree to your terms before the page unlocks."
+msgstr "Wp Legal Eagle ist ein einfaches 1 Klick-Plugin für die Seitenverwaltung. Sie können schnell in legalen Seiten auf Ihre WordPress-Seiten hinzufügen, verwalten Vorlagen, bearbeiten Vorlagen, erstellen Offenlegung Snippets, erstellen Sie Seiten alle aus benutzerdefinierten Kurz-Codes. Darüber hinaus werden die Geschäftsinformationen, die Sie die allgemeinen Einstellungen ausfüllen, automatisch an die entsprechenden Stellen innerhalb der Seiten aufgrund unseres benutzerdefinierten Integrationssystems, das wir haben, ausgefüllt. Das Sahnehäubchen auf dem Kuchen ist die Bewirtung der unbegrenzten Popups, die den Besucher zwingen, zu Ihren Ausdrücken zuzustimmen, bevor die Seite entriegelt."
+
+#: wplegalpages/adminSetting.php:33
+msgid "This plugin is truly unique and according to our buyers \"Truly Awesome\"!"
+msgstr "Dieses Plugin ist wirklich einzigartig und nach unseren Käufern \ \"Truly Awesome \"!"
+
+#: wplegalpages/adminSetting.php:34
+msgid "Plugin Site"
+msgstr "Plugin-Website"
+
+#: wplegalpages/adminSetting.php:154
+msgid "General Settings"
+msgstr "Allgemeine Einstellungen"
+
+#: wplegalpages/adminSetting.php:161
+msgid "Shortcodes"
+msgstr "Kurzschlüsse"
+
+#: wplegalpages/adminSetting.php:164
+msgid "Domain Name:"
+msgstr "Benutzername:"
+
+#: wplegalpages/adminSetting.php:176
+msgid "Phone:"
+msgstr "Telefon:"
+
+#: wplegalpages/adminSetting.php:182
+msgid "Street:"
+msgstr "Straße:"
+
+#: wplegalpages/adminSetting.php:188
+msgid "City, State, Zip code:"
+msgstr "Stadt ,Bundesstaat , Postleitzahl:"
+
+#: wplegalpages/adminSetting.php:194
+msgid "Country:"
+msgstr "Land:"
+
+#: wplegalpages/adminSetting.php:200
+msgid "Email:"
+msgstr "Email:"
+
+#: wplegalpages/adminSetting.php:206
+msgid "Full Mailing Address:"
+msgstr "Vollständige Postanschrift:"
+
+#: wplegalpages/adminSetting.php:212
+msgid "Niche:"
+msgstr "Nische:"
+
+#: wplegalpages/adminSetting.php:218
+msgid "Facebook URL:"
+msgstr "Facebook-URL:"
+
+#: wplegalpages/adminSetting.php:224
+msgid "Google URL:"
+msgstr "Google-URL:"
+
+#: wplegalpages/adminSetting.php:230
+msgid "Twitter URL:"
+msgstr "Twitter-URL:"
+
+#: wplegalpages/adminSetting.php:236
+msgid "LinkedIn URL:"
+msgstr "LinkedIn URL:"
+
+#: wplegalpages/adminSetting.php:242
+msgid "Show legal pages in Search : "
+msgstr "Rechtsseiten anzeigen in Suche:"
+
+#: wplegalpages/adminSetting.php:252
+msgid "Affiliate Disclosure :"
+msgstr "Affiliate-Bekanntmachung:"
+
+#: wplegalpages/adminSetting.php:265
+msgid "Adult Content Site. : "
+msgstr "Adult Content-Website. :"
+
+#: wplegalpages/adminSetting.php:286
+msgid "Exit Url on Leave click :"
+msgstr "Exit Url auf Leave klicken:"
+
+#: wplegalpages/adminSetting.php:309
+msgid "Save"
+msgstr "sparen"
+
+#: wplegalpages/adminSetting.php:310
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: wplegalpages/adminSetting.php:295
+msgid "Give Credit :"
+msgstr "Kredit geben :"
+
+
+#: wplegalpages/adminSetting.php:316
+msgid "DISCLAIMER"
+msgstr "HAFTUNGSAUSSCHLUSS"
+
+#: wplegalpages/adminSetting.php:318
+msgid "WPLegalPages.com (\"Site\") and the documents or pages that it may provide, are provided on the condition that you accept these terms, and any other terms or disclaimers that we may provide. You may not use or post any of the templates or legal documents until and unless you agreed. We are not licensed attorneys and do not purport to be. WPLegalPages.com is not a law firm, is not comprised of a law firm, and its employees are not lawyers. We do not review your site and we will not review your site. We do not purport to act as your attorney and do not make any claims that would constitute legal advice. We do not practice law in any state, nor are any of the documents provided via our Site intended to be in lieu of receiving legal advice. The information we may provide is general in nature, and may be different in your jurisdiction. In other words, do not take these documents to be \"bulletproof\" or to give you protection from lawsuits. They are not a substitute for legal advice and you should have an attorney review them. Accordingly, we disclaim any and all liability and make no warranties, including disclaimer of warranty for implied purpose, merchantability, or fitness for a particular purpose. We provide these documents on an as is basis, and offer no express or implied warranties. The use of our plugin and its related documents is not intended to create any representation or approval of the legality of your site and you may not represent it as such. We will have no responsibility or liability for any claim of loss, injury, or damages related to your use or reliance on these documents, or any third parties use or reliance on these documents. They are to be used at your own risk. Your only remedy for any loss or dissatisfaction with WPLegalPages is to discontinue your use of the service and remove any documents you may have downloaded. To the degree that we have had a licensed attorney review these documents it is for our own internal purposes and you may not rely on this as legal advice. Since the law is different in every state, you should have these documents reviewed by an attorney in your jurisdiction. As stated below, we disclaim any and all liability and warranties, including damages or loss that may result from your use or misuse of the documents. Unless prohibited or limited by law, our damages in any matter are limited to the amount you paid for the WPLegalPages plugin."
+msgstr "WPLegalPages.com ( \"Site\") und die von ihm bereitgestellten Dokumente oder Seiten werden unter der Bedingung gestellt, dass Sie diese Bedingungen akzeptieren und alle anderen Bedingungen oder Haftungsausschlüsse, die wir anbieten können. Sie dürfen die Vorlagen oder Rechtsdokumente erst dann verwenden oder veröffentlichen, wenn Sie dies vereinbart haben. Wir sind nicht lizenzierte Anwälte und behaupten nicht zu sein. WPLegalPages.com ist keine Anwaltskanzlei, sie besteht nicht aus einer Anwaltskanzlei und ihre Angestellten sind keine Rechtsanwälte. Wir überprüfen Ihre Website nicht und wir werden Ihre Website nicht überprüfen. Wir beabsichtigen nicht, als Rechtsanwalt zu handeln und keine Ansprüche zu stellen, die Rechtsberatung darstellen würden. Wir üben kein Recht in irgendeinem Staat, noch sind irgendwelche der Dokumente, die über unsere Seite bereitgestellt werden sollen, anstatt, Rechtsberatung zu empfangen. Die von uns zur Verfügung gestellten Informationen sind allgemeiner Natur und können in Ihrer Rechtsprechung unterschiedlich sein. Mit anderen Worten, nehmen Sie diese Dokumente nicht \"kugelsicher\" oder geben Sie Schutz vor Rechtsstreitigkeiten. Sie sind nicht ein Ersatz für Rechtsberatung und Sie sollten einen Anwalt überprüfen sie haben. Dementsprechend lehnen wir jede Haftung ab und stellen keine Gewährleistungen dar, einschließlich des Haftungsausschlusses für den implizierten Zweck, der Marktgängigkeit oder der Eignung für einen bestimmten Zweck. Wir leisten diese Unterlagen auf einer Basis, und bieten keine ausdrücklichen oder stillschweigenden Garantien. Die Verwendung unseres Plugins und der damit zusammenhängenden Dokumente ist nicht beabsichtigt, eine Darstellung oder Genehmigung der Rechtmäßigkeit Ihrer Website zu erstellen, und Sie dürfen diese nicht als solche darstellen. Wir übernehmen keinerlei Verantwortung oder Haftung für Verluste, Schäden oder Schäden, die mit Ihrer Nutzung oder dem Vertrauen auf diese Dokumente einhergehen oder von Dritten genutzt oder vertraut gemacht werden. Sie sind auf eigenes Risiko zu verwenden. Ihr einziges Mittel gegen jegliche Verluste oder Unzufriedenheit mit WPLegalPages besteht darin, Ihre Nutzung des Dienstes einzustellen und alle Dokumente, die Sie heruntergeladen haben, zu entfernen. In dem Maße, dass wir einen lizenzierten Anwalt überprüft haben diese Dokumente ist es für unsere eigenen internen Zwecke und Sie können sich nicht auf diese als Rechtsberatung verlassen. Da das Gesetz in jedem Staat unterschiedlich ist, sollten Sie diese Dokumente von einem Anwalt in Ihrer Rechtsprechung überprüft werden. Wie unten erwähnt, schließen wir jegliche Haftung und Gewährleistung aus, einschließlich Schäden oder Verluste, die sich aus Ihrer Nutzung oder Missbrauch der Dokumente ergeben können. Soweit nicht gesetzlich verboten oder beschränkt, sind unsere Schäden in jedem Fall auf den Betrag beschränkt, den Sie für das WPLegalPages Plugin bezahlt haben."
+
+#: wplegalpages/adminSetting.php:320
+msgid "Please Tick this checkbox to accept our Terms and Policy"
+msgstr "Bitte aktivieren Sie dieses Kontrollkästchen, um unsere Allgemeinen Geschäftsbedingungen zu akzeptieren"
+
+#: wplegalpages/legal-pages-pro.php:219
+msgid "N.B. This page can still appear in explicitly created menus (<a id=\"ep_toggle_more\" href=\"#ep_explain_more\">explain more</a>)"
+msgstr "N.B. Diese Seite kann weiterhin in explizit angelegten Menüs angezeigt werden (<a id=\"ep_toggle_more\" href=\"#ep_explain_more\"> mehr erklären </a>)"
+
+#: wplegalpages/legal-pages-pro.php:229
+msgid "WordPress provides a simple function for you to maintain the site menus, which your site administrator is using. If a menu includes this page, the checkbox above will not have any effect on the visibility of that menu item."
+msgstr "WordPress bietet eine einfache Funktion für Sie, um die Website-Menüs, die Ihr Website-Administrator zu verwalten. Wenn ein Menü diese Seite enthält, hat das obige Kontrollkästchen keine Auswirkung auf die Sichtbarkeit dieses Menüeintrags."
+
+#: wplegalpages/legal-pages-pro.php:232
+msgid "If you think you no longer need the Exclude Pages plugin you should talk to your WordPress administrator about disabling it."
+msgstr "Wenn Sie denken, dass Sie das Exclude Pages-Plugin nicht mehr benötigen, sollten Sie mit Ihrem WordPress-Administrator darüber reden, sie zu deaktivieren."

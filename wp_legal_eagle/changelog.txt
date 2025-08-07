@@ -1,0 +1,214 @@
+Version 5.1 (08 Dec 2017)
+-------------------------------
+-Added new template - Returns & Refund Policy
+-Made compatible with WordPress v4.9.1
+-Made compatible with PHP v7.0
+
+Version 5.0.5 (05 May 2017)
+-------------------------------
+-Fixed minor issues
+
+Version 5.0.4 (05 April 2017)
+-------------------------------
+-Integrated with wpeka update server for auto updates
+
+Version 5.0.3 (24 Feb 2017)
+-------------------------------
+-Fixed minor bug
+
+Version 5.0.2 (20 Feb 2017)
+-------------------------------
+-Fixed Edit template bug
+
+Version 5.0.1 (2 Feb 2017)
+-------------------------------
+-Added FTC Disclaimer Widget
+
+Version 5.0.0 (23 January 2017)
+-------------------------------
+-Made compatible with Wordpress 4.7.1
+
+Version 4.27 (22 December 2016)
+-------------------------------
+- Integrated with wp-updates for auto update notification on admin dashboard.
+- Added New Template Newsletter : Subscription and Disclaimer.
+
+Version 4.26 (23 November 2016)
+-------------------------------
+- Added feature in EU Cookie Bar to use theme's CSS
+- Removed Update Checker Code
+
+Version 4.25 (4 November 2016)
+-------------------------------
+- Added Blog Comments Policy template and credit note feature.
+
+Version 4.23 (21 October 2016)
+-------------------------------
+- Added COPPA template.
+
+Version 4.22.2 (21 October 2016)
+-------------------------------
+- Fixed popup issue.
+
+Version 4.22.1 (17 October 2016)
+-------------------------------
+- Made compatible with PHP 7.0
+
+Version 4.22 (7 October 2016)
+-------------------------------
+- Added New Template Digital Goods Refund Policy.
+
+Version 4.21.5 (3 October 2016)
+-------------------------------
+- Fixed minor issues.
+
+Version 4.21.3 (30 Sep 2016)
+-------------------------------
+- Fixed some PHP warnings and errors.
+
+Version 4.21.2 (30 Sep 2016)
+-------------------------------
+- Fixed PHP warnings
+
+Version 4.21.1 (20 Sep 2016)
+-------------------------------
+- Fixed unnecessary warnings.
+
+Version 4.20 (20 Sep 2016)
+-------------------------------
+- Change look and feel EU Cookies backend and frontend.
+
+Version 4.16 (20 Sep 2016)
+-------------------------------
+- Fix alignment for create page.
+
+Version 4.15 (8 Sep 2016)
+-------------------------------
+- Added new Feature Affiliate Disclosure and changes look and feel of setting page.
+
+Version 4.14 (2 Sep 2016)
+-------------------------------
+- Added new California Privacy Rights template
+
+Version 4.13 (25 Aug 2016)
+-------------------------------
+- Added new DMCA template
+
+Version 4.12.2 (1 July 2016)
+-------------------------------
+- changed dashboard look and feel
+
+Version 4.12.1 (6 June 2016)
+-------------------------------
+- changed dashboard look and feel
+
+Version 4.12 (7 Apr 2016)
+-------------------------------
+- Added widget for legal pages
+
+Version 4.11 (29 Jan 2016)
+-------------------------------
+- Added print option for legal pages
+
+Version 4.10 (17 Dec 2015)
+-------------------------------
+- Added more customization options (Text color, button text color) for color palette in the EU Cookie Legislation
+
+Version 4.9 (26 Oct 2015)
+-------------------------------
+- Added new feature to show Published Pages in Footer
+
+Version 4.8 (10 Sept 2015)
+-------------------------------
+- Improved Security
+
+Version 4.7 (16 July 2015)
+-------------------------------
+- Added feature to bulk edit and delete templates
+
+Version 4.6 (27 March 2015)
+-------------------------------
+-Added new template of About us
+
+Version 4.5 (10 March 2015)
+-------------------------------
+- Resolved plugin activation warning .
+- Corrected typo's in templates : external-links, linking-policy .
+
+
+Version 4.4.1 (2 March 2015)
+-------------------------------
+- Update notification method changed (Admin will get notification on click)
+
+
+Version 4.4 (20 Feb 2015)
+-------------------------------
+- Admin now have an ability to disable comments for all the Legal Pages .
+- Added Update Notifier .
+
+
+Version 4.3.5.1 (16 Jan 2015)
+-------------------------------
+- Bug fixed related to popup.
+
+
+Version 4.3.5 (15 Jan 2015)
+-------------------------------
+- Added Feature - Visitors will be forced to confirm that he/she is above his/her country's legal age limit.
+
+
+ Version 4.3.4 (31-Oct-2014)
+-------------------------------
+- Resolved multisite compatibility issues
+
+
+Version 4.3.3 (25-Jun-2014)
+-------------------------------
+- WPLegalPages’ popups are now responsive
+
+
+Version 4.3.2 (30-May-2014)
+-------------------------------
+- Now you can choose to exclude legal pages from WordPress search
+
+
+Version 4.3.1 (16-May-2014)
+-------------------------------
+- Introduced a color palette in the EU Cookie Legislation Popup for customizing the popup to look compatible with your site
+
+
+Version 4.3 (11-Apr-2014)
+-------------------------------
+- Added compatibility with WordPress version 3.8.2.
+
+
+Version 4.2 (06-Mar-2014)
+-------------------------------
+- Enhanced the Maximum Number of Allowed Page Templates from 15 to 20
+
+
+Version 4.1 (11-Feb-2014)
+-------------------------------
+- Enhanced level of security
+
+
+Version 4.0 (23-Jan-2014)
+-------------------------------
+- Upgraded to adhere to the EU Cookie Legislation
+
+
+Version 3.2 (04-Jul-2013)
+-------------------------------
+- Rectified the issue of Facebook policy template not showing up in all templates list
+
+
+Version 3.1 (07-May-2013)
+-------------------------------
+- Upgraded the WPLegalPages plugin to support multisite network
+
+
+Version 3.01 (12-Mar-2013)
+-------------------------------
+- Added new sub-menu ‘Legal pages’ to display all legal pages
+- Can clone template
+- Added ‘notes’ field to template which is only visible to site admin
